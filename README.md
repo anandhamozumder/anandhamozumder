@@ -4,9 +4,11 @@
 
 University of Nevada, Reno · Reno, Nevada, USA
 
+[Google Scholar](https://scholar.google.com/citations?user=vxThZbwAAAAJ&hl=en&oi=ao) · [ORCID](https://orcid.org/0009-0006-3125-0100) · [ResearchGate](https://www.researchgate.net/profile/Anandha-Mozumder) · [Research Lab](https://genomeevol.wordpress.com/)
+
 ## About Me
 
-I am a PhD student in the Cellular and Molecular Biology program at the University of Nevada, Reno, working in the Bioinformatics and Genome Evolution Lab.
+I am a PhD student in the Cellular and Molecular Biology program at the University of Nevada, Reno, working in the [Bioinformatics and Genome Evolution Lab](https://genomeevol.wordpress.com/). I also serve as a Graduate Teaching Assistant at the University of Nevada, Reno.
 
 My research focuses on understanding viral genome evolution through comparative genomics, phylogenetics, and molecular evolutionary analyses. My background in veterinary medicine and microbiology complements my computational research, allowing me to connect biological questions with genomic data and quantitative approaches.
 
