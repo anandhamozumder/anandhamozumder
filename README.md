@@ -39,7 +39,18 @@ My research focuses on understanding viral genome evolution through comparative 
 
 ## Research Portfolio
 
-This profile will showcase documented bioinformatics workflows, research code, and computational approaches to evolutionary biology as they become ready for public release.
+This portfolio will showcase documented bioinformatics workflows and reproducible computational research.
+
+| Portfolio area | Planned scope |
+| --- | --- |
+| Bioinformatics pipelines | Sequence quality control, mapping, assembly, and annotation |
+| Viral genome evolution | Comparative genomics and sequence diversity analysis |
+| Phylogenetics | Alignment, tree inference, and phylogenetic visualization |
+| Molecular selection | Codon-based evolutionary models and dN/dS analysis |
+| Transcriptomics | Gene expression analysis and reproducible workflows |
+| Research visualization | Reusable scientific plotting and data visualization scripts |
+
+Repositories will be linked here once they are available for public release.
 
 My goal is to develop transparent, reproducible, and accessible computational methods for biological research.
 
