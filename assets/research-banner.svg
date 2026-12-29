@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Anandha Mozumder — Computational Biology and Genome Evolution</title>
+  <desc id="desc">An academic banner in deep navy and teal with an abstract DNA double helix.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102438"/>
+      <stop offset="1" stop-color="#065564"/>
+    </linearGradient>
+    <linearGradient id="strand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="dot" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#a7f3d0" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="20" fill="url(#dot)"/>
+  <path d="M0 254H1200" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="2"/>
+  <rect x="64" y="48" width="44" height="4" rx="2" fill="#63e6be"/>
+  <text x="64" y="83" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="3" fill="#a7f3d0">COMPUTATIONAL BIOSCIENCES</text>
+  <text x="60" y="150" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Anandha Mozumder</text>
+  <text x="64" y="190" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#e0f2fe">Bioinformatics · Viral Genomics · Molecular Evolution</text>
+  <text x="64" y="225" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#c2e7e3">PhD Student | University of Nevada, Reno</text>
+  <g opacity=".88" stroke-linecap="round">
+    <path d="M885 33 C1085 83 1085 113 885 163 S685 242 885 261" transform="translate(76 -5)" stroke="url(#strand)" stroke-width="6" fill="none"/>
+    <path d="M885 33 C685 83 685 113 885 163 S1085 242 885 261" transform="translate(76 -5)" stroke="#a7f3d0" stroke-width="6" fill="none"/>
+    <g stroke="#7dd3fc" stroke-width="2.5" opacity=".62">
+      <path d="M917 45H1005"/><path d="M878 64H1044"/><path d="M830 86H1092"/><path d="M827 107H1095"/><path d="M866 127H1056"/><path d="M917 146H1005"/><path d="M920 179H1002"/><path d="M867 200H1055"/><path d="M824 220H1098"/><path d="M871 242H1051"/>
+    </g>
+  </g>
+</svg>
