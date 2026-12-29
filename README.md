@@ -45,14 +45,14 @@ This portfolio will showcase documented bioinformatics workflows and reproducibl
 
 | Portfolio area | Planned scope |
 | --- | --- |
-| Bioinformatics pipelines | Sequence quality control, mapping, assembly, and annotation |
+| [Bioinformatics pipelines](https://github.com/anandhamozumder/bioinformatics-pipelines) | FASTA QC, alignment statistics, FastQC and phylogenetic workflow templates |
 | Viral genome evolution | Comparative genomics and sequence diversity analysis |
 | Phylogenetics | Alignment, tree inference, and phylogenetic visualization |
 | Molecular selection | Codon-based evolutionary models and dN/dS analysis |
 | Transcriptomics | Gene expression analysis and reproducible workflows |
 | Research visualization | Reusable scientific plotting and data visualization scripts |
 
-Repositories will be linked here once they are available for public release.
+**Available now:** [Bioinformatics pipelines](https://github.com/anandhamozumder/bioinformatics-pipelines) — an introductory toolkit with original scripts, synthetic demonstration sequences, and unit tests. Additional repositories will be linked as they become ready for public release.
 
 My goal is to develop transparent, reproducible, and accessible computational methods for biological research.
 
